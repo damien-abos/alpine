@@ -16,7 +16,7 @@ This repository contains custom packages for Alpine Linux, organized by architec
    Add the following line:
 
    ```
-   https://damien.abos.github.io/alpine/testing
+   https://damien-abos.github.io/alpine/testing
    ```
 
 
